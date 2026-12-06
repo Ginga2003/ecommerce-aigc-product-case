@@ -23,9 +23,13 @@
 4. [技术实现路径说明](docs/04_%E6%8A%80%E6%9C%AF%E5%AE%9E%E7%8E%B0%E8%B7%AF%E5%BE%84%E8%AF%B4%E6%98%8E.pdf)
 5. [AIGC 内容质量评估标准文档](docs/05_AIGC%E5%86%85%E5%AE%B9%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86%E6%96%87%E6%A1%A3.pdf)
 6. [A/B 测试方案设计](docs/06_AB%E6%B5%8B%E8%AF%95%E6%96%B9%E6%A1%88%E8%AE%BE%E8%AE%A1.pdf)
-7. [商品对比短视频原型](demo/%E5%95%86%E5%93%81%E5%AF%B9%E6%AF%94%E8%A7%86%E9%A2%91_V2.mp4)
+7. [商品对比视频样例 V2](demo/%E5%95%86%E5%93%81%E5%AF%B9%E6%AF%94%E8%A7%86%E9%A2%91_V2.mp4)
 
-## 原型预览
+## 项目演示
+
+[体验商品对比视频工作台（Figma，需访问权限）](https://www.figma.com/proto/aFfZDVPbznwUC7CGTETyRS/?node-id=25-2&starting-point-node-id=25%3A2&page-id=0%3A1&scaling=scale-down&content-scaling=fixed)。交互原型使用固定样例演示资料补交、SKU 冲突修正、卖点确认、单镜头修改与版本比较、逐镜审核和发布素材预览。同一案例包含 API 技术验证和商品对比视频样例。
+
+### 商品对比视频样例
 
 ![商品对比短视频关键帧](demo/%E5%95%86%E5%93%81%E5%AF%B9%E6%AF%94%E8%A7%86%E9%A2%91_V2%E5%85%B3%E9%94%AE%E5%B8%A7.png)
 
